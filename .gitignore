@@ -1,0 +1,4 @@
+# raw Apple Health export contains date of birth, sex, and minute-level records
+data/raw/
+__pycache__/
+*.pkl
