@@ -34,7 +34,7 @@ My own account: **June-September I was home in Pakistan with a car available 24/
 - **But it does not explain the long-term decline.** Even *within* uni months, my median fell each academic year (9,400 in the partial 2023-24 term, 7,877, 5,943, then 4,106 for Oct-Nov 2026), about **-25% per year** (95% CI -30% to -19%).
 - **October 2026 broke the pattern.** In Oct 2024 and Oct 2025 my 30-day median jumped from about 4-5k to about 11k steps when term started. In Oct 2026 it barely moved (4,392 to 4,693).
 
-So something about my routine changed in 2025-26 that car-versus-no-car alone cannot account for. *(Fill in: what changed? For example where I live, how I commute, my schedule or gym habits.)*
+So something about my routine changed in 2025-26 that car-versus-no-car alone cannot account for. I am not sure what, and explaining it is the next step
 
 ### It is not just *how much* I walk, but *how*
 
