@@ -1,0 +1,48 @@
+{
+  "flights": {
+    "uni_median": 10.0,
+    "home_median": 4.0,
+    "ratio": 2.5,
+    "p": 1.3086955719132307e-35,
+    "n_uni": 629,
+    "n_home": 297
+  },
+  "walk_speed": {
+    "uni_median": 4.008,
+    "home_median": 3.76,
+    "ratio": 1.066,
+    "p": 4.222820646355276e-38,
+    "n_uni": 646,
+    "n_home": 364
+  },
+  "step_len": {
+    "uni_median": 61.429,
+    "home_median": 59.113,
+    "ratio": 1.039,
+    "p": 3.5954875725355014e-20,
+    "n_uni": 646,
+    "n_home": 364
+  },
+  "double_support": {
+    "uni_median": 0.294,
+    "home_median": 0.299,
+    "ratio": 0.983,
+    "p": 2.331438971747199e-20,
+    "n_uni": 645,
+    "n_home": 364
+  },
+  "steps": {
+    "uni_median": 7193.0,
+    "home_median": 4068.0,
+    "ratio": 1.768,
+    "p": 1.0746045919249463e-21,
+    "n_uni": 649,
+    "n_home": 365
+  },
+  "flights_per_1000_steps": {
+    "uni_median": 1.6,
+    "home_median": 0.94,
+    "ratio": 1.71,
+    "p": 3.0038876065393112e-18
+  }
+}

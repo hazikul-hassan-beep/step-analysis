@@ -1,0 +1,53 @@
+{
+  "days_total": 1026,
+  "days_dropped_low_steps": 12,
+  "date_range": [
+    "2024-02-07",
+    "2026-11-28"
+  ],
+  "mean_steps": 7039.093688362919,
+  "median_steps": 5578.5,
+  "h1_kruskal_H": 141.6369931073646,
+  "h1_p": 7.564890600678233e-25,
+  "h1_best_month": 10,
+  "h1_worst_month": 7,
+  "h1_best_median": 9202.0,
+  "h1_worst_median": 3220.5,
+  "h2_2025_vs_2024_median_change_pct": -8.813704496788011,
+  "h2_2026_vs_2025_median_change_pct": -29.340540540540538,
+  "h2_months_down_2026_vs_2025": [
+    9,
+    11
+  ],
+  "h2_sign_test_p": 0.0654296875,
+  "h2_trend_pct_per_year": -11.857431415987085,
+  "h2_trend_ci_pct": [
+    -16.470437049998676,
+    -6.918704771695506
+  ],
+  "h3_corr": {
+    "walk_speed": 0.06659265284304115,
+    "step_len": 0.02311024458988424,
+    "double_support": 0.017267224000021033
+  },
+  "h3_speed_steplen_rho": 0.8823350924988502,
+  "h4_n_on": 2965,
+  "h4_n_off": 37331,
+  "h4_mean_on": 3.936748735244519,
+  "h4_mean_off": 3.9146091987892095,
+  "h4_raw_p": 0.916043224234289,
+  "h4_hour_adjusted_diff_kmh": 0.0021406181274962145,
+  "h4_hour_adjusted_ci": [
+    -0.030397969253253717,
+    0.034145385707481095
+  ],
+  "h5_days": 643,
+  "h5_share_ge80": 0.8195956454121306,
+  "h5_share_ge85": 0.6049766718506998,
+  "h5_mean_db": 85.62128101889303,
+  "peak_hour_of_week": [
+    5,
+    22
+  ],
+  "big_days": 6
+}
